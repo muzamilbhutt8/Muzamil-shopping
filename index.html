@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b7a4b">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<title>Muzamil Shopping</title>
+</head>
+<body>
+<header>
+  <div class="brand">🛍️ Muzamil Shopping</div>
+  <button id="installBtn" hidden>Install App</button>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Welcome to Muzamil Shopping</h1>
+    <p>Simple online shopping with Cash on Delivery.</p>
+  </section>
+
+  <section>
+    <h2>Products</h2>
+    <div id="products" class="grid"></div>
+  </section>
+
+  <section class="cart">
+    <h2>Cart <span id="count">(0)</span></h2>
+    <div id="cartItems"></div>
+    <div class="total">Total: Rs. <span id="total">0</span></div>
+    <button id="checkout" class="primary">Order with Cash on Delivery</button>
+  </section>
+</main>
+
+<footer>© 2026 Muzamil Shopping</footer>
+<script src="app.js"></script>
+</body>
+</html>
